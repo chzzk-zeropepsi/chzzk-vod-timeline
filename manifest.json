@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "치지직 다시보기 댓글 타임라인",
+  "short_name": "VOD 타임라인",
+  "version": "0.1.0",
+  "description": "치지직 다시보기에서 댓글의 타임스탬프를 진행바 위 마커 + 옆 목록으로 모아, 스크롤 없이 그 자리에서 구간 이동.",
+  "minimum_chrome_version": "111",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.chzzk.naver.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
